@@ -1,0 +1,28 @@
+{
+  "name": "parkai",
+  "version": "1.0.0",
+  "description": "AI-powered family park discovery and tracking app for London",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "vite"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.8.0",
+    "recharts": "^2.5.0",
+    "lucide-react": "^0.263.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.28",
+    "@types/react-dom": "^18.0.11",
+    "@vitejs/plugin-react": "^3.1.0",
+    "vite": "^4.1.0"
+  },
+  "keywords": ["react", "ai", "parks", "family", "london", "mobile", "dashboard"],
+  "author": "ParkAI Team",
+  "license": "MIT"
+} 

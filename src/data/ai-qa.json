@@ -1,0 +1,58 @@
+{
+  "questions": [
+    {
+      "question": "What are the best parks for young children in London?",
+      "answer": "Based on your visits, Crystal Palace Park and Hyde Park are excellent for young children with playground ratings of 9/10. Crystal Palace has dinosaur models and a maze, while Hyde Park offers the Serpentine Lake and multiple cafes. Both have toilets and easy parking - perfect for family outings!"
+    },
+    {
+      "question": "Which parks have free parking?",
+      "answer": "You've visited several parks with free parking: Hyde Park, Battersea Park, Victoria Park, Hampstead Heath, Richmond Park, and Crystal Palace Park. Regent's Park and Greenwich Park require paid parking. For budget-conscious families, the free parking options are great!"
+    },
+    {
+      "question": "Where can I find parks with cafes?",
+      "answer": "Most of the parks you've visited have cafes: Hyde Park, Regent's Park, Battersea Park, Greenwich Park, Richmond Park, and Crystal Palace Park. Victoria Park and Hampstead Heath don't have cafes, so bring snacks if visiting those. Cafes are perfect for coffee breaks while the kids play!"
+    },
+    {
+      "question": "What's the best time to visit London parks?",
+      "answer": "Based on your visit patterns, you seem to prefer weekends and school holidays. Parks are generally less crowded early mornings (8-10 AM) and late afternoons (4-6 PM). Weekdays during school hours are also quieter. Early morning visits are great for avoiding crowds and getting the best parking spots!"
+    },
+    {
+      "question": "Which parks have the best playgrounds?",
+      "answer": "According to your ratings: Crystal Palace Park (9/10), Hyde Park (9/10), Regent's Park (8/10), Victoria Park (8/10), Richmond Park (7/10), Battersea Park (7/10), Greenwich Park (6/10), and Hampstead Heath (5/10). Crystal Palace and Hyde Park are your top picks for playground fun!"
+    },
+    {
+      "question": "Are there any parks with historical significance?",
+      "answer": "Yes! Greenwich Park is home to the Royal Observatory and offers historic views. Crystal Palace Park has the famous dinosaur models from the 1851 Great Exhibition. Hyde Park has historical monuments and the Serpentine Bridge. These are great for combining education with outdoor fun!"
+    },
+    {
+      "question": "Which parks are good for picnics?",
+      "answer": "All the parks you've visited are great for picnics! Hyde Park, Regent's Park, and Victoria Park have large open spaces. Richmond Park offers beautiful natural settings, and Crystal Palace Park has plenty of grassy areas near the playground. Perfect for family picnic adventures!"
+    },
+    {
+      "question": "What should I bring when visiting London parks?",
+      "answer": "Based on your experiences: comfortable walking shoes, water, snacks, a picnic blanket, and weather-appropriate clothing. Some parks like Hampstead Heath don't have toilets, so plan accordingly. Most have cafes if you forget food. Don't forget sunscreen and hats for sunny days!"
+    },
+    {
+      "question": "How many parks have you visited this year?",
+      "answer": "You've visited 8 different parks so far this year: Hyde Park, Regent's Park, Battersea Park, Greenwich Park, Victoria Park, Hampstead Heath, Richmond Park, and Crystal Palace Park. Your total visit count is 54 visits across all parks - you're a true park explorer!"
+    },
+    {
+      "question": "Which park should I visit next?",
+      "answer": "Based on your preferences for playgrounds, cafes, and easy parking, I'd recommend trying St James's Park (near Buckingham Palace), Kensington Gardens (adjacent to Hyde Park), or Holland Park (known for its beautiful gardens and peacocks). These offer new experiences while maintaining the family-friendly features you love!"
+    },
+    {
+      "question": "What are the best parks for toddlers?",
+      "answer": "For toddlers, I recommend Crystal Palace Park (9/10 rating) with its dinosaur models and maze, Hyde Park (9/10) with the Serpentine Lake, and Victoria Park (8/10) with its excellent playground. These parks have safe play areas, good facilities, and plenty of space for little ones to explore safely."
+    },
+    {
+      "question": "Which parks are best for rainy days?",
+      "answer": "For rainy days, parks with cafes and covered areas are best: Hyde Park, Regent's Park, and Crystal Palace Park all have cafes where you can shelter. Richmond Park has the Isabella Plantation with some covered paths. Always check the weather and bring rain gear for outdoor adventures!"
+    }
+  ],
+  "greetings": [
+    "Hello! I'm your ParkAI assistant, ready to help you discover the best parks in London for your family! 🌳",
+    "Welcome to ParkAI! I can see you've been exploring some amazing London parks. How can I help with your next adventure? 🚀",
+    "Hi there! I'm here to make your family's park experiences even better. What would you like to know about London's wonderful parks? 🎯"
+  ],
+  "fallback": "I'm not sure about that specific question, but I can help you with information about the parks you've visited, playground ratings, parking information, and general London park recommendations. Try asking about your favorite parks, playground ratings, or parking options! I'm here to make your family's park adventures more enjoyable."
+} 

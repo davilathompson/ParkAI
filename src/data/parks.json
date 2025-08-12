@@ -1,0 +1,122 @@
+{
+  "parks": [
+    {
+      "id": 1,
+      "name": "Hyde Park",
+      "location": "Westminster, London",
+      "visitDate": "2024-01-15",
+      "parkingFree": true,
+      "parkingEasy": true,
+      "hasToilets": true,
+      "hasCafe": true,
+      "playgroundRating": 9,
+      "visitCount": 12,
+      "favoriteFeatures": ["Serpentine Lake", "Playground", "Cafes"]
+    },
+    {
+      "id": 2,
+      "name": "Regent's Park",
+      "location": "Camden, London",
+      "visitDate": "2024-01-20",
+      "parkingFree": false,
+      "parkingEasy": true,
+      "hasToilets": true,
+      "hasCafe": true,
+      "playgroundRating": 8,
+      "visitCount": 8,
+      "favoriteFeatures": ["Queen Mary's Gardens", "London Zoo", "Playground"]
+    },
+    {
+      "id": 3,
+      "name": "Battersea Park",
+      "location": "Wandsworth, London",
+      "visitDate": "2024-02-05",
+      "parkingFree": true,
+      "parkingEasy": false,
+      "hasToilets": true,
+      "hasCafe": true,
+      "playgroundRating": 7,
+      "visitCount": 5,
+      "favoriteFeatures": ["Thames Views", "Playground", "Peace Pagoda"]
+    },
+    {
+      "id": 4,
+      "name": "Greenwich Park",
+      "location": "Greenwich, London",
+      "visitDate": "2024-02-12",
+      "parkingFree": false,
+      "parkingEasy": false,
+      "hasToilets": true,
+      "hasCafe": true,
+      "playgroundRating": 6,
+      "visitCount": 3,
+      "favoriteFeatures": ["Royal Observatory", "Playground", "Historic Views"]
+    },
+    {
+      "id": 5,
+      "name": "Victoria Park",
+      "location": "Tower Hamlets, London",
+      "visitDate": "2024-02-18",
+      "parkingFree": true,
+      "parkingEasy": true,
+      "hasToilets": true,
+      "hasCafe": false,
+      "playgroundRating": 8,
+      "visitCount": 7,
+      "favoriteFeatures": ["Playground", "Lake", "Sports Facilities"]
+    },
+    {
+      "id": 6,
+      "name": "Hampstead Heath",
+      "location": "Camden, London",
+      "visitDate": "2024-03-01",
+      "parkingFree": true,
+      "parkingEasy": false,
+      "hasToilets": false,
+      "hasCafe": true,
+      "playgroundRating": 5,
+      "visitCount": 4,
+      "favoriteFeatures": ["Natural Ponds", "Hiking Trails", "City Views"]
+    },
+    {
+      "id": 7,
+      "name": "Richmond Park",
+      "location": "Richmond, London",
+      "visitDate": "2024-03-10",
+      "parkingFree": true,
+      "parkingEasy": true,
+      "hasToilets": true,
+      "hasCafe": true,
+      "playgroundRating": 7,
+      "visitCount": 6,
+      "favoriteFeatures": ["Deer", "Playground", "Wide Open Spaces"]
+    },
+    {
+      "id": 8,
+      "name": "Crystal Palace Park",
+      "location": "Bromley, London",
+      "visitDate": "2024-03-15",
+      "parkingFree": true,
+      "parkingEasy": true,
+      "hasToilets": true,
+      "hasCafe": true,
+      "playgroundRating": 9,
+      "visitCount": 9,
+      "favoriteFeatures": ["Dinosaur Models", "Playground", "Maze"]
+    }
+  ],
+  "monthlyStats": [
+    { "month": "Jan", "visits": 20, "parks": 2 },
+    { "month": "Feb", "visits": 15, "parks": 3 },
+    { "month": "Mar", "visits": 19, "parks": 3 }
+  ],
+  "parkingStats": {
+    "free": 5,
+    "paid": 3
+  },
+  "amenityStats": {
+    "withToilets": 7,
+    "withCafe": 6,
+    "easyParking": 5
+  }
+} 
