@@ -2,7 +2,7 @@
   "name": "parkai",
   "version": "1.0.0",
   "description": "AI-powered family park discovery and tracking app for London",
-  "main": "index.js",
+  "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

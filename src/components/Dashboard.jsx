@@ -144,7 +144,7 @@ const Dashboard = () => {
         </div>
 
         {/* Overview Tab */}
-        {(activeTab === 'overview' || window.innerWidth > 768) && (
+        {(activeTab === 'overview' || (typeof window !== 'undefined' && window.innerWidth > 768)) && (
           <>
             {/* Statistics Cards */}
             <div className="stats-grid">
@@ -191,7 +191,7 @@ const Dashboard = () => {
         )}
 
         {/* Charts Tab */}
-        {(activeTab === 'charts' || window.innerWidth > 768) && (
+        {(activeTab === 'charts' || (typeof window !== 'undefined' && window.innerWidth > 768)) && (
           <div className="charts-grid">
             <div className="chart-card">
               <div className="chart-title">Monthly Park Visits</div>
@@ -258,7 +258,7 @@ const Dashboard = () => {
         )}
 
         {/* AI Chat Tab */}
-        {(activeTab === 'ai' || window.innerWidth > 768) && (
+        {(activeTab === 'ai' || (typeof window !== 'undefined' && window.innerWidth > 768)) && (
           <div className="card" style={{ maxWidth: '800px', margin: '0 auto' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
               <Sparkles size={24} color="#10b981" />
